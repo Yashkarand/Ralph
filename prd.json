@@ -1,0 +1,16 @@
+{
+  "branchName": "ralph/test",
+  "userStories": [
+    {
+      "id": "US-001",
+      "title": "Add startup console log",
+      "acceptanceCriteria": [
+        "Console log added once",
+        "typecheck passes"
+      ],
+      "priority": 1,
+      "passes": false,
+      "notes": "Test story"
+    }
+  ]
+}
